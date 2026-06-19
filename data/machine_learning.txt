@@ -1,0 +1,23 @@
+Machine Learning
+
+Machine learning is a branch of artificial intelligence that enables computers to learn from data and improve their performance without being explicitly programmed for every task. Instead of writing fixed rules manually, developers provide data to a machine learning algorithm, and the algorithm identifies patterns from that data. These patterns are then used to make predictions, classifications, or decisions.
+
+In traditional programming, a developer writes instructions that tell the computer exactly what to do. For example, if a program needs to calculate total marks, the developer writes a formula. But some problems are difficult to solve using fixed rules. For example, identifying whether an email is spam, recognizing a person’s face, predicting house prices, or recommending movies depends on many hidden patterns. Machine learning is useful for these types of problems because it learns from examples.
+
+A machine learning system usually follows a pipeline. First, data is collected from different sources such as files, databases, sensors, websites, or user activity. Next, the data is cleaned because real-world data often contains missing values, duplicate records, wrong formats, or unnecessary information. After cleaning, important features are selected. Features are the input values that help the model understand the problem. For example, in house price prediction, features may include location, number of rooms, area, and age of the building.
+
+After preparing the data, the dataset is divided into training data and testing data. Training data is used to teach the model, while testing data is used to check how well the model performs on unseen examples. The algorithm learns from training data and builds a mathematical model. Then the model is evaluated using performance metrics such as accuracy, precision, recall, F1-score, or mean squared error, depending on the problem type.
+
+Machine learning is commonly divided into three main types: supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labeled data. This means the input data already contains correct answers. For example, if a dataset contains emails labeled as spam or not spam, a supervised learning model can learn to classify new emails. Common supervised learning tasks include classification and regression.
+
+Unsupervised learning works with unlabeled data. The model tries to find hidden structures or patterns in the data. For example, a business can use unsupervised learning to group customers based on purchasing behavior. Clustering is a common unsupervised learning technique.
+
+Reinforcement learning is based on learning through actions and rewards. An agent interacts with an environment and learns which actions give better rewards. This type of learning is used in robotics, game playing, autonomous vehicles, and decision-making systems.
+
+Some popular machine learning algorithms include linear regression, logistic regression, decision trees, random forests, support vector machines, k-nearest neighbors, naive Bayes, and neural networks. Each algorithm has its own strengths and is suitable for different types of problems.
+
+Machine learning is used in many real-world applications. It is used in recommendation systems, fraud detection, medical diagnosis, speech recognition, image recognition, chatbots, search engines, self-driving cars, and financial forecasting. In business, machine learning helps organizations make data-driven decisions and automate repetitive tasks.
+
+However, machine learning also has limitations. A model is only as good as the data used to train it. If the data is biased, incomplete, or poor quality, the model’s predictions may also be wrong. Machine learning models also need proper evaluation and monitoring because performance can decrease over time when real-world data changes.
+
+In conclusion, machine learning is a powerful technology that allows computers to learn from data and make intelligent predictions. It is an important part of artificial intelligence and is widely used in modern applications. Understanding machine learning helps developers build smarter systems that can analyze patterns, automate decisions, and solve complex problems.

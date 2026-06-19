@@ -1,0 +1,1 @@
+Data science is an interdisciplinary field that uses statistics, programming, machine learning, and domain knowledge to extract insights from data. It includes collecting data, cleaning data, analyzing patterns, building predictive models, and communicating results through reports and visualizations.

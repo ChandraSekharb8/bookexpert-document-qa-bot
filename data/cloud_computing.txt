@@ -1,0 +1,23 @@
+Cloud Computing
+
+Cloud computing is a technology model that allows users and organizations to access computing resources such as servers, storage, databases, networking, software, analytics, and artificial intelligence services through the internet. Instead of buying and maintaining physical hardware in their own location, users can rent computing power from cloud service providers. This makes cloud computing flexible, scalable, and cost-effective.
+
+In traditional computing, a company has to purchase servers, install software, manage security, maintain backups, and upgrade hardware regularly. This requires high investment and skilled maintenance teams. Cloud computing reduces this burden because the cloud provider manages most of the infrastructure. Users can focus more on building applications and solving business problems instead of managing physical machines.
+
+The main characteristic of cloud computing is on-demand access. Users can create servers, databases, or storage whenever they need them. They can also remove those resources when they are no longer required. This pay-as-you-use model helps organizations save money because they only pay for what they actually consume.
+
+Another important feature of cloud computing is scalability. Scalability means increasing or decreasing resources based on demand. For example, an e-commerce website may receive normal traffic on regular days but very high traffic during festival sales. With cloud computing, the website can scale up resources during high traffic and scale down after the sale ends. This helps maintain performance without permanently paying for extra servers.
+
+Cloud computing is commonly divided into three service models: Infrastructure as a Service, Platform as a Service, and Software as a Service. Infrastructure as a Service provides basic computing resources such as virtual machines, storage, and networks. Platform as a Service provides a development platform where developers can build and deploy applications without managing servers. Software as a Service provides ready-to-use applications through a browser, such as email, office tools, and customer management systems.
+
+Cloud deployment models include public cloud, private cloud, hybrid cloud, and multi-cloud. Public cloud services are available to many users over the internet. Private cloud is used by a single organization and gives more control over security and customization. Hybrid cloud combines public and private cloud environments. Multi-cloud means using services from more than one cloud provider.
+
+Cloud computing is widely used in modern software development. Developers use cloud platforms to host websites, deploy APIs, store files, manage databases, run machine learning models, and monitor applications. Startups benefit from cloud computing because they can launch products quickly without buying expensive infrastructure. Large companies use the cloud to improve reliability, disaster recovery, and global availability.
+
+Security is an important part of cloud computing. Cloud providers offer tools such as identity management, encryption, firewalls, access control, and monitoring. However, security is a shared responsibility. The cloud provider secures the infrastructure, while the user must secure applications, data, passwords, and access permissions.
+
+Cloud computing also supports backup and disaster recovery. Data can be stored in multiple locations, so if one server or region fails, the system can recover from another location. This improves business continuity and reduces downtime.
+
+Popular cloud providers include Amazon Web Services, Microsoft Azure, Google Cloud Platform, IBM Cloud, and Oracle Cloud. These platforms provide many services for computing, storage, databases, artificial intelligence, DevOps, analytics, and networking.
+
+In conclusion, cloud computing is one of the most important technologies in modern IT. It helps organizations reduce cost, improve scalability, increase speed, and build reliable applications. It is useful for students, developers, startups, and enterprises because it provides powerful computing resources through the internet without requiring ownership of physical infrastructure.
